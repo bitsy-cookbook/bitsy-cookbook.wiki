@@ -1,4 +1,6 @@
-Welcome to the bitsy-cookbook wiki!
+# Welcome to the Bitsy Cookbook
+
+This is a wiki. Please feel free to make changes or add missing content!
 
 ## Basics
 * [[Entities]] - tiles, walls, sprites, items
