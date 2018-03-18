@@ -4,7 +4,7 @@ This is a wiki. Please feel free to make changes or add missing content!
 
 The vision for the Bitsy Cookbook is to 
 * Be a reference about Bitsy's components
-* Document the common techniques on using those components creatively
+* Document the common techniques for using those components creatively
 * Show working examples of the common techniques
 
 ## Basics
