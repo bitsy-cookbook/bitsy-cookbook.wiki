@@ -2,11 +2,16 @@
 
 This is a wiki. Please feel free to make changes or add missing content!
 
+The vision for the Bitsy Cookbook is to 
+* Be a reference about Bitsy's components
+* Document the common techniques on using those components creatively
+* Show working examples of the common techniques
+
 ## Basics
 * [[Entities]] - tiles, walls, sprites, items
 * [[Rooms]] - palettes, exits, endings
 * [[Dialogs]] - variable text, text effects
-* [[Exits and Endings]]
+* [[Exits and Endings]] - moving around rooms, ending the game
 * [[Inventory]] - keeping track of items
 * [[Variables]] - keeping track of game state
 * [[Publishing Bitsy Games]] - sharing games with others
