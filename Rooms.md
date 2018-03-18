@@ -11,7 +11,7 @@ An ending is a place on the board that will display a final [[dialog]] and resta
 ### Multiple endings
 You can have multiple endings. This can help bring finality to a player's choices in game.
 ### Examples
-* [The Visitator of Oh-No by Cephalopunk] uses multiple endings to have the player make a final choice 
+* [The Visitator of Oh-No by Cephalopunk](https://cephalopodunk.itch.io/the-visitator-of-ohno) uses multiple endings to have the player make a final choice 
 
 ### No endings
 Not every game needs an ending. This can create a certain type of drama to a Bitsy game.
