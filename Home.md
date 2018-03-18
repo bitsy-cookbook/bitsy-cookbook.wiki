@@ -1,6 +1,8 @@
 # Welcome to the Bitsy Cookbook
 
-This is a wiki. Please feel free to make changes or add missing content!
+Founded March 2018 - We're new!
+
+This is a wiki. Please feel free to make changes or add missing content! 
 
 The vision for the Bitsy Cookbook is to 
 * Be a reference about Bitsy's components
