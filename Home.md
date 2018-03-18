@@ -13,6 +13,7 @@ This is a wiki. Please feel free to make changes or add missing content!
 
 ## How do I...
 * Create a [[Transition]]
+* Create a [[Cut Scene]]
 * Create a [[Locked Door]]
 * Use [[Mazes]] to tell story
 
