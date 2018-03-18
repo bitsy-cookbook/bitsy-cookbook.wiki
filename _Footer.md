@@ -1,1 +1,1 @@
-Text and examples are available under the [Creative Commons Attribution-ShareAlike License](http://creativecommons.org/licenses/by-sa/4.0/); additional copyright terms may apply.
+Text and specific examples are available under the [Creative Commons Attribution-ShareAlike License](http://creativecommons.org/licenses/by-sa/4.0/); additional copyright terms may apply.
