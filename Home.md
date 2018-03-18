@@ -17,9 +17,9 @@ The vision for the Bitsy Cookbook is to
 * [[Publishing Bitsy Games]] - sharing games with others
 
 ## How do I...
-* Create a [[Transition]]
-* Create a [[Cut Scene]]
-* Create a [[Locked Door]]
+* Create a [[Transition|Transitions]]
+* Create a [[Cut Scene|Cut Scenes]]
+* Create a [[Locked Door|Locked Doors]]
 * Use [[Mazes]] to tell story
 
 ## Bitsy Community
