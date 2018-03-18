@@ -1,0 +1,20 @@
+Welcome to the bitsy-cookbook wiki!
+
+## Basics
+* [[Entities]] - tiles, walls, sprites, items
+* [[Rooms]] - palettes, exits, endings
+* [[Dialogs]] - variable text, text effects
+* [[Exits and Endings]]
+* [[Inventory]] - keeping track of items
+* [[Variables]] - keeping track of game state
+* [[Publishing Bitsy Games]] - sharing games with others
+
+## How do I...
+* Create a [[Transition]]
+* Create a [[Locked Door]]
+* Use [[Mazes]] to tell story
+
+## Bitsy Community
+* **[Bitsy Game Editor](https://ledoux.itch.io/bitsy)** ([fullscreen editor](http://ledoux.io/bitsy/editor.html))
+* [Bitsy Community Forum](https://ledoux.itch.io/bitsy/community) on itch.io
+* [Bitsy Discord](https://discord.gg/9rAjhtr) - real time chat
